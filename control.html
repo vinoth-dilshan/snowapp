@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Snow Control</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: Inter, sans-serif;
+    background: rgba(20,20,20,0.95);
+    color: #fff;
+    border-radius: 12px;
+    padding: 14px;
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+
+  .title {
+    font-weight: 600;
+    font-size: 14px;
+    opacity: 0.9;
+  }
+
+  .close {
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+    background: #ff4d4d;
+    border: none;
+    color: white;
+    cursor: pointer;
+  }
+
+  .section {
+    margin-top: 12px;
+  }
+
+  label {
+    font-size: 12px;
+    opacity: 0.7;
+  }
+
+  input[type="range"] {
+    width: 100%;
+    margin-top: 6px;
+  }
+
+  button.action {
+    margin-top: 12px;
+    width: 100%;
+    padding: 8px;
+    background: #2f80ff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  button.action:hover {
+    opacity: 0.9;
+  }
+</style>
+</head>
+
+<body>
+
+  <div class="header">
+    <div class="title">❄ Snow Control</div>
+    <button class="close" id="closeBtn">✕</button>
+  </div>
+
+  <div class="section">
+    <label>Snow Speed</label>
+    <input type="range" min="0" max="5" step="0.1" id="speed">
+  </div>
+
+  <div class="section">
+    <label>Snow Density</label>
+    <input type="range" min="50" max="400" id="density">
+  </div>
+
+  <button class="action" id="pause">Pause / Resume</button>
+
+<div style="text-align:center; margin-top:12px; font-size:10px; opacity:0.6;">
+    <p>build by BVD</p>
+</div>
+
+<script src="control.js"></script>
+</body>
+</html>
